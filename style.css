@@ -1,0 +1,23 @@
+:root { --ink: #1d1b19; --muted: #6b645c; --line: #e6e0d8; --accent: #e8590c; --bg: #fbf8f4; }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif }
+header { border-bottom: 1px solid var(--line); background: #fff }
+.bar { max-width: 760px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 22px; flex-wrap: wrap }
+.brand { font-weight: 700; color: var(--ink); text-decoration: none; margin-right: auto }
+.brand span { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 7px;
+  background: var(--accent); color: #fff; font-size: 13px; margin-right: 8px }
+nav a { color: var(--muted); text-decoration: none; font-size: 15px }
+nav a:hover, nav a[aria-current] { color: var(--ink) }
+main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 6px }
+h2 { font-size: 20px; margin: 34px 0 8px }
+.updated { color: var(--muted); margin: 0 0 28px }
+.lead { font-size: 18px; color: #3a3632 }
+ul { padding-left: 22px }
+li { margin: 4px 0 }
+a { color: var(--accent) }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 28px 0 }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px }
+.card b { display: block; margin-bottom: 4px }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px }
+footer .bar { padding: 18px 24px }
